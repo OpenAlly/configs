@@ -42,6 +42,9 @@ Use either **cjs**, **esm** or **esm-ts-next**
 }
 ```
 
+> [!IMPORTANT]
+> The configurations are compatible with TypeScript 7 (tsgo). The **cjs** configuration uses `"moduleResolution": "bundler"` and requires TypeScript 6.0 or later.
+
 > [!NOTE]
 > The original inspiration for those configurations is [The TSConfig Cheat Sheet
 ](https://www.totaltypescript.com/tsconfig-cheat-sheet) by Matt Pocock.
