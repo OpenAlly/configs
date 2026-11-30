@@ -1,5 +1,11 @@
 # @openally/config.eslint
 
+## 3.1.0
+
+### Minor Changes
+
+- [#231](https://github.com/OpenAlly/configs/pull/231) [`6295170`](https://github.com/OpenAlly/configs/commit/6295170f7bc36cff2596821d573716dee03c7ab4) Thanks [@fraxken](https://github.com/fraxken)! - Replace the @stylistic rules deprecated in v6 (`array-bracket-spacing`, `object-curly-spacing`, `function-call-argument-newline`, `array-bracket-newline`, `array-element-newline`, `function-paren-newline`, `object-curly-newline`, `object-property-newline`) with `@stylistic/list-style`
+
 ## 3.0.3
 
 ### Patch Changes

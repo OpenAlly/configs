@@ -1,5 +1,11 @@
 # @openally/config.typescript
 
+## 2.0.0
+
+### Major Changes
+
+- [#234](https://github.com/OpenAlly/configs/pull/234) [`2135021`](https://github.com/OpenAlly/configs/commit/213502106ee08750f8eb9e119fc668b4cf4b91e0) Thanks [@fraxken](https://github.com/fraxken)! - Support TypeScript 7 (tsgo): the `cjs` preset now uses `"moduleResolution": "bundler"` because `node10` (`"Node"`) was removed in TypeScript 7. This combination with `"module": "CommonJS"` requires TypeScript 6.0 or later.
+
 ## 1.3.0
 
 ### Minor Changes
