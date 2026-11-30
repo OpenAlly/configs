@@ -24,7 +24,7 @@
 
     /* Others */
     "module": "CommonJS",
-    "moduleResolution": "Node",
+    "moduleResolution": "bundler",
     "sourceMap": true,
     "declaration": true,
     "composite": false,
