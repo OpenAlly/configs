@@ -5,7 +5,8 @@ export default {
   "@stylistic/brace-style": ["error", "stroustrup"],
   "@stylistic/comma-dangle": ["error", "never"],
   "@stylistic/comma-spacing": [
-    "error", { before: false, after: true }
+    "error",
+    { before: false, after: true }
   ],
   "@stylistic/function-call-spacing": ["error", "never"],
   "@stylistic/key-spacing": ["error", { beforeColon: false }],
@@ -13,7 +14,8 @@ export default {
   "@stylistic/lines-around-comment": "off",
   "@stylistic/lines-between-class-members": "off",
   "@stylistic/member-delimiter-style": [
-    "error", {
+    "error",
+    {
       multiline: {
         delimiter: "semi",
         requireLast: true
@@ -27,9 +29,6 @@ export default {
   ],
   "@stylistic/no-extra-parens": "off",
   "@stylistic/no-extra-semi": "error",
-  "@stylistic/object-curly-newline": "off",
-  "@stylistic/object-curly-spacing": ["error", "always"],
-  "@stylistic/object-property-newline": "off",
   "@stylistic/padding-line-between-statements": [
     "error",
     {

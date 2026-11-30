@@ -26,8 +26,10 @@ function lint(
     process.execPath,
     [
       kOxlintBin,
-      "--config", `test/${configFile}`,
-      "--format", "json",
+      "--config",
+      `test/${configFile}`,
+      "--format",
+      "json",
       ...files
     ],
     { cwd: kWorkspaceDir, encoding: "utf8" }

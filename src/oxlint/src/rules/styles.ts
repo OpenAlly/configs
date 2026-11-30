@@ -2,15 +2,6 @@
 import type { DummyRuleMap } from "oxlint";
 
 export default {
-  // See: https://eslint.style/rules/js/array-bracket-newline
-  "@stylistic/array-bracket-newline": "off",
-
-  // See: https://eslint.style/rules/default/array-bracket-spacing
-  "@stylistic/array-bracket-spacing": ["error", "never"],
-
-  // See: https://eslint.style/rules/js/array-element-newline
-  "@stylistic/array-element-newline": "off",
-
   // See: https://eslint.style/rules/default/block-spacing
   "@stylistic/block-spacing": ["error", "always"],
 
@@ -25,7 +16,8 @@ export default {
 
   // See: https://eslint.style/rules/default/comma-spacing
   "@stylistic/comma-spacing": [
-    "error", { before: false, after: true }
+    "error",
+    { before: false, after: true }
   ],
 
   // See: https://eslint.style/rules/js/comma-style
@@ -48,9 +40,6 @@ export default {
 
   // See: https://eslint.org/docs/rules/func-style
   "func-style": ["error", "declaration"],
-
-  // See: https://eslint.style/rules/js/function-paren-newline
-  "@stylistic/function-paren-newline": "off",
 
   // See: https://eslint.org/docs/rules/id-blacklist
   "id-denylist": "off",
@@ -196,15 +185,6 @@ export default {
 
   // See: https://eslint.style/rules/js/nonblock-statement-body-position
   "@stylistic/nonblock-statement-body-position": "off",
-
-  // See: https://eslint.style/rules/js/object-curly-newline
-  "@stylistic/object-curly-newline": "off",
-
-  // See: https://eslint.style/rules/js/object-curly-spacing
-  "@stylistic/object-curly-spacing": ["error", "always"],
-
-  // See: https://eslint.style/rules/js/object-property-newline
-  "@stylistic/object-property-newline": "off",
 
   // See: https://eslint.org/docs/rules/one-var
   "one-var": ["error", "never"],
