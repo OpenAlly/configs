@@ -2,8 +2,13 @@
 import type { DummyRuleMap } from "oxlint";
 
 export default {
-  // https://eslint.style/rules/js/function-call-argument-newline#consistent
-  "@stylistic/function-call-argument-newline": ["error", "consistent"],
+  // https://eslint.style/rules/default/list-style
+  "@stylistic/list-style": ["error", {
+    singleLine: { spacing: "never" },
+    overrides: {
+      "{}": { singleLine: { spacing: "always" } }
+    }
+  }],
   // https://eslint.style/rules/js/function-call-spacing#never
   "@stylistic/function-call-spacing": ["error", "never"],
   // https://eslint.style/rules/default/plus/indent-binary-ops#options
