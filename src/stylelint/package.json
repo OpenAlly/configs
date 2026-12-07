@@ -51,6 +51,6 @@
     "stylelint": "^18.0.0"
   },
   "devDependencies": {
-    "stylelint": "18.0.0"
+    "stylelint": "18.2.0"
   }
 }
