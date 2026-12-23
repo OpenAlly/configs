@@ -6,7 +6,7 @@
 
 ## Requirements
 - [Node.js](https://nodejs.org/en/) `^20.19.0 || >=22.12.0` (same as Oxlint)
-- [oxlint](https://www.npmjs.com/package/oxlint) `>=1.83.0 <1.93.0`
+- [oxlint](https://www.npmjs.com/package/oxlint) `>=1.83.0 <1.100.0`
 
 ## Getting Started
 
