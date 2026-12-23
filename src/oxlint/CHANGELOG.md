@@ -1,5 +1,11 @@
 # @openally/config.oxlint
 
+## 1.3.0
+
+### Minor Changes
+
+- [#243](https://github.com/OpenAlly/configs/pull/243) [`c2342df`](https://github.com/OpenAlly/configs/commit/c2342dfc19a6a6c1b75b3d313e762443225db6bd) Thanks [@fraxken](https://github.com/fraxken)! - Update `typescript-eslint` to 8.77, `eslint` to 10.17 and `@stylistic/eslint-plugin` to 6.1, and support oxlint up to 1.99
+
 ## 1.2.0
 
 ### Minor Changes
